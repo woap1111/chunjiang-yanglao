@@ -1,0 +1,7 @@
+Chunjiang Yanglao is the Android client of the Chunjiang smart elderly-care service platform, for community, home-based and institutional care.
+
+Features:
+- Browse goods, categories and a shopping cart
+- Place and pay for orders, manage orders and refunds
+- Order home-care services: community service station, home visit, or in-facility care
+- Member and account center
